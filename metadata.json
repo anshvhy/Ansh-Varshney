@@ -1,0 +1,5 @@
+{
+  "name": "solox ai",
+  "description": "An AI-powered application that leverages the Gemini API to answer questions and generate stunning images from text prompts.",
+  "requestFramePermissions": []
+}
